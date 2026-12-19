@@ -126,6 +126,8 @@ behaviour):
 - Update product details by clicking on an edit button
 - Delete product by clicking on a delete button
 
+![alt text](image.png)
+
 ### Stock
 - View stock levels for a product by clicking on a product
 - View products filtered by stock levels
